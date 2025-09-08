@@ -8,7 +8,7 @@ placeholder
 placeholder
 
 ### Motivation
-placeholder
+Speech-to-text and Artificial Intelligence are extremely important elements of computer science, to the extent that it is difficult to overstate. Additionally, there are many different programs online that are able to parse PDF files and generate some kind of useful output. We hope to tie all of this together into a helpful and constructive application, touching all of these facets and expanding our knowledge in computer science. 
 
 ### Risks
 placeholder
