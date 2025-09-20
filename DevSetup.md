@@ -8,23 +8,25 @@ d. Routing: React Router/Next.js
 e. API Communication: Axios/Fetch API
 f. Type Checking: TypeScript
 g. Build Tools: Vite/Webpack
+
 2. Backend (Server-Side)
-a. Runtime Environment: Node.js/Deno
-b. Web Framework: Express.js/NestJS/Fastify
-c. API Specification & Docs: OpenAPI (formerly Swagger)
-d. Authentication & Authorization: JWT/OAuth2/Passport.js
-e. Data Validation: Joi/Yup/Zod
+a. Runtime Environment: .Net Framework
+b. Web Framework: Asp.Net Core
+c. API Specification & Docs: OpenAPI
+d. Authentication &Authorization: ASP.Net Identity
+e. Data Validation: FluentValidation
+
 3. Database Layer
-a. SQL Databases: Microsoft SQL Server/PostgreSQL/MySQL/MariaDB
-b. NoSQL Databases: MongoDB/Redis/Cassandra
-c. ORM/ODM: Prisma/Sequelize/Mongoose/TypeORM
-d. Database Migration Tool: Flyway/Liquibase/Prisma Migrate
-2
+a. SQL Databases: MySQL
+c. ORM: Entity Framework Core
+d. Database Migration Tool: Entity Framework Core
+
+
 4. DevOps & Infrastructure & CI/CD
 DevOps
 a. Containerization: Docker
-b. Container Registries: Docker Hub/GitHub Container Registry/AWS ECR
-c. Version Control: Git + GitHub /Bitbucket/GitLab
+b. Container Registries: Docker Hub
+c. Version Control: Git + GitHub
 Infrastructure
 a. Orchestration (Scaling): Kubernetes/Docker Swarm
 b. Web Server/Reverse Proxy: Nginx/Apache
@@ -33,27 +35,30 @@ CI/CD
 a. CI/CD: GitHub Actions/GitLab CI/Jenkins
 b. Hosting & Cloud Providers: AWS/GCP/Azure/Netlify/Vercel
 c. Monitoring & Logging: Prometheus + Grafana/ELK Stack/Datadog
+
 5. Testing
-a. Unit Testing: Jest/Mocha + Chai
-b. Integration Testing: Supertest/Playwright
-c. End-to-End Testing: Cypress/Selenium
+a. Unit Testing: xUnit
+b. Integration Testing: Supertest
+c. End-to-End Testing: Cypress
 d. Linting & Formatting: ESLint/Prettier
+
 6. Security
-a. HTTPS/TLS: Let’s Encrypt/Cloudflare SSL
+a. HTTPS/TLS: Cloudflare SSL
 b. Input Sanitization: Helmet.js/DOMPurify
 c. Vulnerability Scanning: OWASP ZAP/Snyk
 d. Secrets Management: Vault/AWS Secrets Manager
+
 7. Project Management & Collaboration
-a. Version Control: Git + GitHub/GitLab/Bitbucket
-b. Agile Tools: Jira/Trello/ClickUp
-c. Documentation: Confluence/Notion/Markdown + MkDocs/Swagger UI
-3
+a. Version Control: Git + GitHub
+b. Documentation: Swagger UI
+
 8. Optional Enhancements
 a. Caching Layer: Redis/Varnish
 b. Message Queue: RabbitMQ /Kafka/SQS
 c. Search Engine: Elasticsearch/Meilisearch/Algolia
 d. Content Delivery Network (CDN): Cloudflare/Akamai/AWS CloudFront
 e. Real-Time Communication: WebSockets/Socket.IO
+
 9. Project Management & Documentation
-a. Agile Tools: Jira/Trello/ClickUp
-b. Documentation: Confluence/Notion/Markdown + MkDocs/Swagger U
+a. Agile Tools: Trello
+b. Documentation: Swagger U
