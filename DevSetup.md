@@ -11,9 +11,12 @@
 ## 3. Database Layer
 * SQL Databases: MySQL
 
-## . Project Management & Collaboration
+## 4. Speech Recognition
+* Vosk API
+
+## 5. Project Management & Collaboration
 * Version Control: Git + GitHub
 
-## . Project Management & Documentation
+## 6. Project Management & Documentation
 * Agile Tools: Trello
 * Documentation: GitHub
