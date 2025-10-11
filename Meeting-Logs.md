@@ -10,12 +10,6 @@
 * We've discussed the software we'll use and user stories. 
 * We're brainstorming about the Artificial Intelligence we'll be using for the chatbot and we're working on the user stories.
 * We plan to do the user stories and start preparing for coding. We'll need to go into detail about the different parts of our project. 
-### Oct 8, 2025
-* -
-* -
-* -
-* -
-* -
 ### Oct 10, 2025
 * 20 minutes
 * Everyone present
