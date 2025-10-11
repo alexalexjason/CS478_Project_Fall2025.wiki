@@ -1,0 +1,1 @@
+![alt]https://cdn.discordapp.com/attachments/1411030140527575091/1426287401583513630/Component_Diagram_1.png?ex=68eaad27&is=68e95ba7&hm=570be9c01e6f4bee19ff01719c92b4cb6286f18976792376265ad4ee74c9bd42&(url)
