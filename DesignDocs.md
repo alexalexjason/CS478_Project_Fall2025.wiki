@@ -1,1 +1,3 @@
-![alt]https://cdn.discordapp.com/attachments/1411030140527575091/1426287401583513630/Component_Diagram_1.png?ex=68eaad27&is=68e95ba7&hm=570be9c01e6f4bee19ff01719c92b4cb6286f18976792376265ad4ee74c9bd42&(url)
+![alt
+<img width="1208" height="644" alt="Component Diagram" src="https://github.com/user-attachments/assets/64e94df8-c348-46e4-925f-d3e74e98cdff" />
+](url)
