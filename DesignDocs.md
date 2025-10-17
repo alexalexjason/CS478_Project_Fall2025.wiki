@@ -1,4 +1,4 @@
-##UI Mockup
+## UI Mockup - Landing Page
 ![UIMockup](https://github.com/user-attachments/assets/dbc5ce11-2df4-406b-8c89-e89108fbc49a)
 
 ## Component Diagram
