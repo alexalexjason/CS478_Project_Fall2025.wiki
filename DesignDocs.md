@@ -1,5 +1,5 @@
 ##UI Mockup
-![Component Diagram](url)
+![UIMockup](https://github.com/user-attachments/assets/dbc5ce11-2df4-406b-8c89-e89108fbc49a)
 
 ## Component Diagram
 ![Component Diagram](https://github.com/user-attachments/assets/64e94df8-c348-46e4-925f-d3e74e98cdff)
