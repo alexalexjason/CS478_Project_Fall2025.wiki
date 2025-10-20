@@ -16,3 +16,13 @@
 * We discussed the upcoming design documentation and details about how we'll do the Artificial Intelligence.
 * We plan on working on the design documentation and updating our GitHub accordingly.
 * We're going to start setting the project up on Visual Studio, and possibly other platforms, to start the messy process of putting it together on Monday.
+### Oct 13, 2025
+* 30 minutes
+* Everyone present
+* Test
+* Test
+### Oct 20, 2025
+* 50 minutes
+* Everyone present
+* 
+* 
