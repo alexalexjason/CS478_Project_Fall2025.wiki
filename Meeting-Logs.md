@@ -19,10 +19,10 @@
 ### Oct 13, 2025
 * 30 minutes
 * Everyone present
-* Test
-* Test
+* The team met with the Professor and discussed a better plan for the project.
+* We assigned issues for each team member to work on.
 ### Oct 20, 2025
 * 50 minutes
 * Everyone present
-* 
-* 
+* We discussed what each member worked on last week and the issues we were having.
+* We discussed what to work on for the coming week.
