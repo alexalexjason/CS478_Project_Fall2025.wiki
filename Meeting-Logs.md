@@ -26,3 +26,20 @@
 * Everyone present
 * We discussed what each member worked on last week and the issues we were having.
 * We discussed what to work on for the coming week.
+### Oct 27, 2025
+* 30 minutes
+* Everyone present
+* We met again and talked about our progress and the different parts we are doing.
+* We discussed the various features of our project and their functionality. 
+* We're going to work on improving the voice recognition system and, more importantly, research how to make the chatbot. 
+### Nov 3, 2025
+* 40 minutes
+* Everyone present 
+* We discussed our progress and talked about our objectives with the Professor.
+* We're going to work on the presentation demo and touch up on our individual code.
+* We're going to present and design our chatbot.
+### Nov 5, 2025
+* 50 minutes
+* Everyone present
+* Phase I Demo
+* We're going to start putting our code together and programming our chatbot. 
