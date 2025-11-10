@@ -43,3 +43,9 @@
 * Everyone present
 * Phase I Demo
 * We're going to start putting our code together and programming our chatbot. 
+### Nov 10, 2025
+* 50 minutes
+* Everyone present
+* We discussed what we did in Phase I and how we experimented with AI chatbots. 
+* We're researching about Gemini API and plan on using that for our project.
+* We're going to set Gemini API up, work on setting up a functional chatbot, and reconfigure how we're going to store files. 
