@@ -55,3 +55,9 @@
 * We discussed what we have for our project so far and I showed our Gemini prototype.
 * We're working on combining our projects together and finally merging them.
 * We're going to merge our different elements and have something like our final website coming up.
+### Nov 24, 2025
+* - minutes
+* Everyone present
+* -
+* -
+* -
