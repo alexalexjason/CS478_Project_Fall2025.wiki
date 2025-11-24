@@ -56,7 +56,7 @@
 * We're working on combining our projects together and finally merging them.
 * We're going to merge our different elements and have something like our final website coming up.
 ### Nov 24, 2025
-* - minutes
+* 1 1/2 hours
 * Everyone present
 * -
 * -
