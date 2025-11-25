@@ -62,7 +62,7 @@
 * We're working on the remaining features of this project and how we'll divide them. 
 * We're going to further develop the website and chatbot and combine them. 
 ### Nov 25, 2025
-* 1 1/3 hours
+* 1 1/2 hours
 * Evan and Jason present
 * We talked about what we have done so far.
 * We've been working on adding sentiment analysis to the AI and fixing up the website. 
