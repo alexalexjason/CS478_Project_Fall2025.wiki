@@ -67,3 +67,15 @@
 * We talked about what we have done so far.
 * We've been working on adding sentiment analysis to the AI and fixing up the website. 
 * We'll combine all of these features together in the very near future.
+### Dec 1, 2025
+* 
+* 
+* 
+* 
+* 
+### Dec 2, 2025
+* 
+*
+*
+*
+*
