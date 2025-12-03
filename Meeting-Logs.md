@@ -68,14 +68,14 @@
 * We've been working on adding sentiment analysis to the AI and fixing up the website. 
 * We'll combine all of these features together in the very near future.
 ### Dec 1, 2025
-* 
-* 
-* 
-* 
-* 
+* 1 hour
+* Everyone present
+* Reviewed what we've been working on.
+* Debugging Gemini API Key and continued to work on chatbot.
+* Worked on the Phase II Demo PowerPoint.
 ### Dec 2, 2025
-* 
-*
-*
-*
-*
+* 45 Minutes
+* Jason and Evan present
+* Reviewed past work.
+* Continued debugging API Key and chatbot issues.
+* Continued working on Phase II Demo PowerPoint.
